@@ -1,0 +1,10 @@
+flowchart TD
+  Settings[Settings AI models] --> Collect[Collection URL text file]
+  Collect --> Status[Recently collected]
+  Status --> Library[Knowledge library details]
+  Library --> Analysis[Optional AI analysis]
+  Library --> Search[Search]
+  Analysis --> Search
+  Search --> Ask[Ask with citations]
+  Library --> Notes[Notes preview and generate]
+  Library -.-> Cover[Optional MiniMax cover]

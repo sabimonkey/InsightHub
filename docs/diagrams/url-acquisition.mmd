@@ -1,0 +1,7 @@
+flowchart TB
+  URL[Submitted URL] --> Route[url_acquirer classify]
+  Route -->|X / Twitter status| Fx[FxEmbed v2]
+  Route -->|other public web| Crawl[Crawl4AI 0.9.5]
+  Crawl --> Egress[Egress filter / SSRF guard]
+  Fx --> Payload[AcquisitionPayload markdown]
+  Egress --> Payload

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img">
+<title>URL 获取路径</title>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+    <path d="M0,0 L6,3 L0,6 Z" fill="#4A7FD4"/>
+  </marker>
+  <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#9AA8B5" flood-opacity="0.35"/>
+  </filter>
+</defs>
+<rect width="100%" height="100%" fill="#FAFCFE"/>
+<g filter="url(#softShadow)">
+<polygon points="120.0,518.4 142.7,531.5 142.7,529.1 120.0,516.0" fill="#D5DEE8" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="126.9,540.6 104.2,527.5 104.2,525.1 126.9,538.2" fill="#C5D0DC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="142.7,531.5 126.9,540.6 126.9,538.2 142.7,529.1" fill="#B7C3D0" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="120.0,516.0 142.7,529.1 126.9,538.2 104.2,525.1" fill="#E8FAFC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="120.0,520.0 139.9,531.5 139.9,520.5 120.0,509.0" fill="#5BC4CC" stroke="#1A1A1A" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="126.9,539.0 107.0,527.5 107.0,516.5 126.9,528.0" fill="#7EDCE2" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="139.9,531.5 126.9,539.0 126.9,528.0 139.9,520.5" fill="#3FA8B6" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="120.0,509.0 139.9,520.5 126.9,528.0 107.0,516.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="115.7" y="510.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1A1A1A">提交的 URL</text>
+<text x="115.7" y="524.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#4A4A4A">收集页</text>
+<polygon points="156.4,539.4 179.1,552.5 179.1,550.1 156.4,537.0" fill="#D5DEE8" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="163.3,561.6 140.6,548.5 140.6,546.1 163.3,559.2" fill="#C5D0DC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="179.1,552.5 163.3,561.6 163.3,559.2 179.1,550.1" fill="#B7C3D0" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="156.4,537.0 179.1,550.1 163.3,559.2 140.6,546.1" fill="#E8F7EF" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="156.4,541.0 176.3,552.5 176.3,541.5 156.4,530.0" fill="#4AAB84" stroke="#1A1A1A" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="163.3,560.0 143.4,548.5 143.4,537.5 163.3,549.0" fill="#6EC9A3" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="176.3,552.5 163.3,560.0 163.3,549.0 176.3,541.5" fill="#2E8F6E" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="156.4,530.0 176.3,541.5 163.3,549.0 143.4,537.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="152.1" y="531.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1A1A1A">url_acquirer</text>
+<text x="152.1" y="545.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#4A4A4A">识别站点</text>
+<polygon points="214.4,547.9 237.1,561.0 237.1,558.6 214.4,545.5" fill="#D5DEE8" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="221.3,570.1 198.6,557.0 198.6,554.6 221.3,567.7" fill="#C5D0DC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="237.1,561.0 221.3,570.1 221.3,567.7 237.1,558.6" fill="#B7C3D0" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="214.4,545.5 237.1,558.6 221.3,567.7 198.6,554.6" fill="#F1EDFF" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="214.4,549.5 234.3,561.0 234.3,550.0 214.4,538.5" fill="#9684E0" stroke="#1A1A1A" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="221.3,568.5 201.4,557.0 201.4,546.0 221.3,557.5" fill="#B8A8F0" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="234.3,561.0 221.3,568.5 221.3,557.5 234.3,550.0" fill="#7A68CA" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="214.4,538.5 234.3,550.0 221.3,557.5 201.4,546.0" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="210.1" y="540.4" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1A1A1A">FxEmbed v2</text>
+<text x="210.1" y="554.4" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#4A4A4A">X / Twitter</text>
+<polygon points="171.1,572.9 193.8,586.0 193.8,583.6 171.1,570.5" fill="#D5DEE8" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="178.0,595.1 155.3,582.0 155.3,579.6 178.0,592.7" fill="#C5D0DC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="193.8,586.0 178.0,595.1 178.0,592.7 193.8,583.6" fill="#B7C3D0" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="171.1,570.5 193.8,583.6 178.0,592.7 155.3,579.6" fill="#E8F7EF" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="171.1,574.5 191.0,586.0 191.0,575.0 171.1,563.5" fill="#4AAB84" stroke="#1A1A1A" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="178.0,593.5 158.1,582.0 158.1,571.0 178.0,582.5" fill="#6EC9A3" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="191.0,586.0 178.0,593.5 178.0,582.5 191.0,575.0" fill="#2E8F6E" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="171.1,563.5 191.0,575.0 178.0,582.5 158.1,571.0" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="166.8" y="565.4" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1A1A1A">Crawl4AI 0.9.5</text>
+<text x="166.8" y="579.4" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#4A4A4A">网页与 GitHub</text>
+<polygon points="209.2,594.9 231.9,608.0 231.9,605.6 209.2,592.5" fill="#D5DEE8" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="216.1,617.1 193.4,604.0 193.4,601.6 216.1,614.7" fill="#C5D0DC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="231.9,608.0 216.1,617.1 216.1,614.7 231.9,605.6" fill="#B7C3D0" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="209.2,592.5 231.9,605.6 216.1,614.7 193.4,601.6" fill="#FFF7D6" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="209.2,596.5 229.1,608.0 229.1,597.0 209.2,585.5" fill="#E0BC4A" stroke="#1A1A1A" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="216.1,615.5 196.2,604.0 196.2,593.0 216.1,604.5" fill="#F2D676" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="229.1,608.0 216.1,615.5 216.1,604.5 229.1,597.0" fill="#C4A034" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="209.2,585.5 229.1,597.0 216.1,604.5 196.2,593.0" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="204.9" y="587.4" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1A1A1A">出口过滤</text>
+<text x="204.9" y="601.4" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#4A4A4A">SSRF 防护</text>
+<polygon points="267.2,603.4 289.9,616.5 289.9,614.1 267.2,601.0" fill="#D5DEE8" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="274.2,625.6 251.5,612.5 251.5,610.1 274.2,623.2" fill="#C5D0DC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="289.9,616.5 274.2,625.6 274.2,623.2 289.9,614.1" fill="#B7C3D0" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="267.2,601.0 289.9,614.1 274.2,623.2 251.5,610.1" fill="#FFF0E6" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="267.2,605.0 287.1,616.5 287.1,605.5 267.2,594.0" fill="#E8875A" stroke="#1A1A1A" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="274.2,624.0 254.2,612.5 254.2,601.5 274.2,613.0" fill="#F5A77A" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="287.1,616.5 274.2,624.0 274.2,613.0 287.1,605.5" fill="#CC6B44" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="267.2,594.0 287.1,605.5 274.2,613.0 254.2,601.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="263.0" y="595.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1A1A1A">AcquisitionPayload</text>
+<text x="263.0" y="609.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#4A4A4A">正文 Markdown</text>
+<path d="M117.0,526.6 Q135.2,509.1 153.3,547.6" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M117.0,526.6 Q135.2,509.1 153.3,547.6" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" />
+<path d="M153.3,547.6 Q182.4,523.9 211.4,556.1" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M153.3,547.6 Q182.4,523.9 211.4,556.1" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+<path d="M153.3,547.6 Q160.7,536.4 168.1,581.1" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M153.3,547.6 Q160.7,536.4 168.1,581.1" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" />
+<path d="M168.1,581.1 Q187.1,564.1 206.2,603.1" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M168.1,581.1 Q187.1,564.1 206.2,603.1" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" />
+<path d="M206.2,603.1 Q235.2,579.4 264.2,611.6" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M206.2,603.1 Q235.2,579.4 264.2,611.6" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" />
+<path d="M211.4,556.1 Q237.8,555.9 264.2,611.6" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M211.4,556.1 Q237.8,555.9 264.2,611.6" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" />
+</g>
+</svg>

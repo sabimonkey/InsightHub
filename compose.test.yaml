@@ -1,0 +1,37 @@
+name: ${COMPOSE_PROJECT_NAME:-insighthub_pytest}
+
+# Isolated PostgreSQL and Redis for automated tests only.
+# Do not attach operator volumes or reuse the user Redis on 6380.
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_DB: insighthub_test
+      POSTGRES_USER: insighthub_test
+      POSTGRES_PASSWORD: ${TEST_POSTGRES_PASSWORD:-pytest-only-not-a-secret}
+    ports:
+      - "127.0.0.1:${TEST_POSTGRES_HOST_PORT:-25432}:5432"
+    volumes:
+      - postgres_pytest_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 3s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    ports:
+      - "127.0.0.1:${TEST_REDIS_HOST_PORT:-26379}:6379"
+    volumes:
+      - redis_pytest_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  postgres_pytest_data:
+  redis_pytest_data:

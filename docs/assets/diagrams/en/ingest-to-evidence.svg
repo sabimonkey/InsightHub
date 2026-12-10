@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 620" width="1280" height="620" role="img">
+<title>Source to evidence pipeline</title>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+    <path d="M0,0 L6,3 L0,6 Z" fill="#4A7FD4"/>
+  </marker>
+  <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#9AA8B5" flood-opacity="0.35"/>
+  </filter>
+</defs>
+<rect width="100%" height="100%" fill="#FAFCFE"/>
+<g filter="url(#softShadow)">
+<polygon points="120.0,518.4 142.7,531.5 142.7,529.1 120.0,516.0" fill="#D5DEE8" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="126.9,540.6 104.2,527.5 104.2,525.1 126.9,538.2" fill="#C5D0DC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="142.7,531.5 126.9,540.6 126.9,538.2 142.7,529.1" fill="#B7C3D0" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="120.0,516.0 142.7,529.1 126.9,538.2 104.2,525.1" fill="#E8FAFC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="120.0,520.0 139.9,531.5 139.9,520.5 120.0,509.0" fill="#5BC4CC" stroke="#1A1A1A" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="126.9,539.0 107.0,527.5 107.0,516.5 126.9,528.0" fill="#7EDCE2" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="139.9,531.5 126.9,539.0 126.9,528.0 139.9,520.5" fill="#3FA8B6" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="120.0,509.0 139.9,520.5 126.9,528.0 107.0,516.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="115.7" y="510.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1A1A1A">URL / text / file</text>
+<text x="115.7" y="524.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#4A4A4A">Collection</text>
+<polygon points="151.2,536.4 173.9,549.5 173.9,547.1 151.2,534.0" fill="#D5DEE8" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="158.1,558.6 135.4,545.5 135.4,543.1 158.1,556.2" fill="#C5D0DC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="173.9,549.5 158.1,558.6 158.1,556.2 173.9,547.1" fill="#B7C3D0" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="151.2,534.0 173.9,547.1 158.1,556.2 135.4,543.1" fill="#E8FAFC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="151.2,538.0 171.1,549.5 171.1,538.5 151.2,527.0" fill="#5BC4CC" stroke="#1A1A1A" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="158.1,557.0 138.2,545.5 138.2,534.5 158.1,546.0" fill="#7EDCE2" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="171.1,549.5 158.1,557.0 158.1,546.0 171.1,538.5" fill="#3FA8B6" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="151.2,527.0 171.1,538.5 158.1,546.0 138.2,534.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="146.9" y="528.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1A1A1A">Source + bytes</text>
+<text x="146.9" y="542.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#4A4A4A">immutable raw</text>
+<polygon points="182.4,554.4 205.0,567.5 205.0,565.1 182.4,552.0" fill="#D5DEE8" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="189.3,576.6 166.6,563.5 166.6,561.1 189.3,574.2" fill="#C5D0DC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="205.0,567.5 189.3,576.6 189.3,574.2 205.0,565.1" fill="#B7C3D0" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="182.4,552.0 205.0,565.1 189.3,574.2 166.6,561.1" fill="#E8F7EF" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="182.4,556.0 202.3,567.5 202.3,556.5 182.4,545.0" fill="#4AAB84" stroke="#1A1A1A" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="189.3,575.0 169.4,563.5 169.4,552.5 189.3,564.0" fill="#6EC9A3" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="202.3,567.5 189.3,575.0 189.3,564.0 202.3,556.5" fill="#2E8F6E" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="182.4,545.0 202.3,556.5 189.3,564.0 169.4,552.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="178.1" y="546.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1A1A1A">ExtractionService</text>
+<text x="178.1" y="560.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#4A4A4A">routing</text>
+<polygon points="213.5,572.4 236.2,585.5 236.2,583.1 213.5,570.0" fill="#D5DEE8" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="220.5,594.6 197.8,581.5 197.8,579.1 220.5,592.2" fill="#C5D0DC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="236.2,585.5 220.5,594.6 220.5,592.2 236.2,583.1" fill="#B7C3D0" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="213.5,570.0 236.2,583.1 220.5,592.2 197.8,579.1" fill="#E8F7EF" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="213.5,574.0 233.4,585.5 233.4,574.5 213.5,563.0" fill="#4AAB84" stroke="#1A1A1A" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="220.5,593.0 200.5,581.5 200.5,570.5 220.5,582.0" fill="#6EC9A3" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="233.4,585.5 220.5,593.0 220.5,582.0 233.4,574.5" fill="#2E8F6E" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="213.5,563.0 233.4,574.5 220.5,582.0 200.5,570.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="209.3" y="564.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1A1A1A">ExtractedDocument</text>
+<text x="209.3" y="578.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#4A4A4A">provenance</text>
+<polygon points="244.7,590.4 267.4,603.5 267.4,601.1 244.7,588.0" fill="#D5DEE8" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="251.6,612.6 228.9,599.5 228.9,597.1 251.6,610.2" fill="#C5D0DC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="267.4,603.5 251.6,612.6 251.6,610.2 267.4,601.1" fill="#B7C3D0" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="244.7,588.0 267.4,601.1 251.6,610.2 228.9,597.1" fill="#E8F7EF" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="244.7,592.0 264.6,603.5 264.6,592.5 244.7,581.0" fill="#4AAB84" stroke="#1A1A1A" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="251.6,611.0 231.7,599.5 231.7,588.5 251.6,600.0" fill="#6EC9A3" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="264.6,603.5 251.6,611.0 251.6,600.0 264.6,592.5" fill="#2E8F6E" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="244.7,581.0 264.6,592.5 251.6,600.0 231.7,588.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="240.5" y="582.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1A1A1A">ContentChunks</text>
+<text x="240.5" y="596.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#4A4A4A">search corpus</text>
+<polygon points="275.9,608.4 298.6,621.5 298.6,619.1 275.9,606.0" fill="#D5DEE8" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="282.8,630.6 260.1,617.5 260.1,615.1 282.8,628.2" fill="#C5D0DC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="298.6,621.5 282.8,630.6 282.8,628.2 298.6,619.1" fill="#B7C3D0" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="275.9,606.0 298.6,619.1 282.8,628.2 260.1,615.1" fill="#F1EDFF" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="275.9,610.0 295.8,621.5 295.8,610.5 275.9,599.0" fill="#9684E0" stroke="#1A1A1A" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="282.8,629.0 262.9,617.5 262.9,606.5 282.8,618.0" fill="#B8A8F0" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="295.8,621.5 282.8,629.0 282.8,618.0 295.8,610.5" fill="#7A68CA" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="275.9,599.0 295.8,610.5 282.8,618.0 262.9,606.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="271.6" y="600.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1A1A1A">AnalysisRun</text>
+<text x="271.6" y="614.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#4A4A4A">RQ job</text>
+<polygon points="307.1,626.4 331.5,640.5 331.5,638.1 307.1,624.0" fill="#D5DEE8" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="315.7,649.6 291.3,635.5 291.3,633.1 315.7,647.2" fill="#C5D0DC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="331.5,640.5 315.7,649.6 315.7,647.2 331.5,638.1" fill="#B7C3D0" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="307.1,624.0 331.5,638.1 315.7,647.2 291.3,633.1" fill="#F1EDFF" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="307.1,628.0 328.7,640.5 328.7,629.5 307.1,617.0" fill="#9684E0" stroke="#1A1A1A" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="315.7,648.0 294.1,635.5 294.1,624.5 315.7,637.0" fill="#B8A8F0" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="328.7,640.5 315.7,648.0 315.7,637.0 328.7,629.5" fill="#7A68CA" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="307.1,617.0 328.7,629.5 315.7,637.0 294.1,624.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="302.9" y="619.0" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1A1A1A">Claims &amp; Evidence</text>
+<text x="302.9" y="633.0" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#4A4A4A">validated</text>
+<polygon points="282.8,640.4 305.5,653.5 305.5,651.1 282.8,638.0" fill="#D5DEE8" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="289.7,662.6 267.1,649.5 267.1,647.1 289.7,660.2" fill="#C5D0DC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="305.5,653.5 289.7,662.6 289.7,660.2 305.5,651.1" fill="#B7C3D0" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="282.8,638.0 305.5,651.1 289.7,660.2 267.1,647.1" fill="#FFF0E6" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="282.8,642.0 302.7,653.5 302.7,642.5 282.8,631.0" fill="#E8875A" stroke="#1A1A1A" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="289.7,661.0 269.8,649.5 269.8,638.5 289.7,650.0" fill="#F5A77A" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="302.7,653.5 289.7,661.0 289.7,650.0 302.7,642.5" fill="#CC6B44" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="282.8,631.0 302.7,642.5 289.7,650.0 269.8,638.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="278.6" y="632.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1A1A1A">Library / Search / Ask</text>
+<text x="278.6" y="646.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#4A4A4A">downstream</text>
+<polygon points="159.0,567.9 181.7,581.0 181.7,578.6 159.0,565.5" fill="#D5DEE8" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="165.9,590.1 143.2,577.0 143.2,574.6 165.9,587.7" fill="#C5D0DC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="181.7,581.0 165.9,590.1 165.9,587.7 181.7,578.6" fill="#B7C3D0" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="159.0,565.5 181.7,578.6 165.9,587.7 143.2,574.6" fill="#FFF7D6" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="159.0,569.5 178.9,581.0 178.9,570.0 159.0,558.5" fill="#E0BC4A" stroke="#1A1A1A" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="165.9,588.5 146.0,577.0 146.0,566.0 165.9,577.5" fill="#F2D676" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="178.9,581.0 165.9,588.5 165.9,577.5 178.9,570.0" fill="#C4A034" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="159.0,558.5 178.9,570.0 165.9,577.5 146.0,566.0" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="154.7" y="560.4" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1A1A1A">Cover job</text>
+<text x="154.7" y="574.4" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#4A4A4A">optional MiniMax</text>
+<path d="M117.0,526.6 Q132.6,507.6 148.1,544.6" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M117.0,526.6 Q132.6,507.6 148.1,544.6" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" />
+<path d="M148.1,544.6 Q163.7,525.6 179.3,562.6" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M148.1,544.6 Q163.7,525.6 179.3,562.6" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" />
+<path d="M179.3,562.6 Q194.9,543.6 210.5,580.6" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M179.3,562.6 Q194.9,543.6 210.5,580.6" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" />
+<path d="M210.5,580.6 Q226.1,561.6 241.7,598.6" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M210.5,580.6 Q226.1,561.6 241.7,598.6" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" />
+<path d="M241.7,598.6 Q260.7,595.6 279.8,648.6" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M241.7,598.6 Q260.7,595.6 279.8,648.6" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" />
+<path d="M241.7,598.6 Q257.3,579.6 272.9,616.6" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M241.7,598.6 Q257.3,579.6 272.9,616.6" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+<path d="M272.9,616.6 Q288.9,597.9 304.9,635.1" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M272.9,616.6 Q288.9,597.9 304.9,635.1" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+<path d="M304.9,635.1 Q292.3,613.9 279.8,648.6" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M304.9,635.1 Q292.3,613.9 279.8,648.6" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+<path d="M148.1,544.6 Q152.0,532.4 155.9,576.1" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M148.1,544.6 Q152.0,532.4 155.9,576.1" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+</g>
+</svg>

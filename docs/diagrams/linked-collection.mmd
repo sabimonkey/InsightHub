@@ -1,0 +1,7 @@
+flowchart LR
+  OK[URL extraction succeeded] --> Run[LinkedCollectionRun]
+  Run --> Discover[Discover in-body links]
+  Discover --> Policy[Candidate policy and limits]
+  Policy --> Relations[SourceRelation edges]
+  Policy --> Snapshots[Selected source snapshots]
+  Snapshots --> Unified[Unified AnalysisRun]

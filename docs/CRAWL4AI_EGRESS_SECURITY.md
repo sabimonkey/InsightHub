@@ -1,0 +1,4 @@
+# Crawl4AI egress isolation
+
+- English: [CRAWL4AI_EGRESS_SECURITY.en.md](CRAWL4AI_EGRESS_SECURITY.en.md)
+- 简体中文: [CRAWL4AI_EGRESS_SECURITY.zh-CN.md](CRAWL4AI_EGRESS_SECURITY.zh-CN.md)

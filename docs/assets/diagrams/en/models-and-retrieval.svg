@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 680" width="1100" height="680" role="img">
+<title>Models and retrieval</title>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+    <path d="M0,0 L6,3 L0,6 Z" fill="#4A7FD4"/>
+  </marker>
+  <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#9AA8B5" flood-opacity="0.35"/>
+  </filter>
+</defs>
+<rect width="100%" height="100%" fill="#FAFCFE"/>
+<g filter="url(#softShadow)">
+<polygon points="120.0,518.4 142.7,531.5 142.7,529.1 120.0,516.0" fill="#D5DEE8" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="126.9,540.6 104.2,527.5 104.2,525.1 126.9,538.2" fill="#C5D0DC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="142.7,531.5 126.9,540.6 126.9,538.2 142.7,529.1" fill="#B7C3D0" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="120.0,516.0 142.7,529.1 126.9,538.2 104.2,525.1" fill="#E8F7EF" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="120.0,520.0 139.9,531.5 139.9,520.5 120.0,509.0" fill="#4AAB84" stroke="#1A1A1A" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="126.9,539.0 107.0,527.5 107.0,516.5 126.9,528.0" fill="#6EC9A3" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="139.9,531.5 126.9,539.0 126.9,528.0 139.9,520.5" fill="#2E8F6E" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="120.0,509.0 139.9,520.5 126.9,528.0 107.0,516.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="115.7" y="510.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1A1A1A">ContentChunks</text>
+<text x="115.7" y="524.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#4A4A4A">per source</text>
+<polygon points="175.4,526.4 198.1,539.5 198.1,537.1 175.4,524.0" fill="#D5DEE8" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="182.4,548.6 159.7,535.5 159.7,533.1 182.4,546.2" fill="#C5D0DC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="198.1,539.5 182.4,548.6 182.4,546.2 198.1,537.1" fill="#B7C3D0" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="175.4,524.0 198.1,537.1 182.4,546.2 159.7,533.1" fill="#F1EDFF" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="175.4,528.0 195.3,539.5 195.3,528.5 175.4,517.0" fill="#9684E0" stroke="#1A1A1A" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="182.4,547.0 162.4,535.5 162.4,524.5 182.4,536.0" fill="#B8A8F0" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="195.3,539.5 182.4,547.0 182.4,536.0 195.3,528.5" fill="#7A68CA" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="175.4,517.0 195.3,528.5 182.4,536.0 162.4,524.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="171.2" y="518.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1A1A1A">Embedding provider</text>
+<text x="171.2" y="532.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#4A4A4A">optional BGE-M3</text>
+<rect x="207.0" y="532.1" width="19.9" height="9.3" fill="#5BC4CC" stroke="#1A1A1A" stroke-width="1.2"/>
+<ellipse cx="217.0" cy="543.6" rx="10.0" ry="4.4" fill="#5BC4CC" stroke="#1A1A1A" stroke-width="1.2"/>
+<ellipse cx="217.0" cy="530.0" rx="10.0" ry="4.4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+<ellipse cx="217.0" cy="530.0" rx="10.0" ry="4.4" fill="#7EDCE2" stroke="#1A1A1A" stroke-width="1.2"/>
+<text x="217.0" y="542.4" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#1A1A1A">vector(1024)</text>
+<rect x="127.4" y="534.1" width="20.8" height="9.3" fill="#5BC4CC" stroke="#1A1A1A" stroke-width="1.2"/>
+<ellipse cx="137.8" cy="545.6" rx="10.4" ry="4.4" fill="#5BC4CC" stroke="#1A1A1A" stroke-width="1.2"/>
+<ellipse cx="137.8" cy="532.0" rx="10.4" ry="4.4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+<ellipse cx="137.8" cy="532.0" rx="10.4" ry="4.4" fill="#7EDCE2" stroke="#1A1A1A" stroke-width="1.2"/>
+<text x="137.8" y="544.4" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#1A1A1A">FTS + trigram</text>
+<polygon points="78.4,542.4 101.1,555.5 101.1,553.1 78.4,540.0" fill="#D5DEE8" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="85.4,564.6 62.7,551.5 62.7,549.1 85.4,562.2" fill="#C5D0DC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="101.1,555.5 85.4,564.6 85.4,562.2 101.1,553.1" fill="#B7C3D0" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="78.4,540.0 101.1,553.1 85.4,562.2 62.7,549.1" fill="#E8FAFC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="78.4,544.0 98.3,555.5 98.3,544.5 78.4,533.0" fill="#5BC4CC" stroke="#1A1A1A" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="85.4,563.0 65.4,551.5 65.4,540.5 85.4,552.0" fill="#7EDCE2" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="98.3,555.5 85.4,563.0 85.4,552.0 98.3,544.5" fill="#3FA8B6" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="78.4,533.0 98.3,544.5 85.4,552.0 65.4,540.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="74.2" y="534.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1A1A1A">Search / Ask</text>
+<text x="74.2" y="548.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#4A4A4A">user query</text>
+<polygon points="147.7,582.4 170.4,595.5 170.4,593.1 147.7,580.0" fill="#D5DEE8" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="154.6,604.6 132.0,591.5 132.0,589.1 154.6,602.2" fill="#C5D0DC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="170.4,595.5 154.6,604.6 154.6,602.2 170.4,593.1" fill="#B7C3D0" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="147.7,580.0 170.4,593.1 154.6,602.2 132.0,589.1" fill="#E8F7EF" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="147.7,584.0 167.6,595.5 167.6,584.5 147.7,573.0" fill="#4AAB84" stroke="#1A1A1A" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="154.6,603.0 134.7,591.5 134.7,580.5 154.6,592.0" fill="#6EC9A3" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="167.6,595.5 154.6,603.0 154.6,592.0 167.6,584.5" fill="#2E8F6E" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="147.7,573.0 167.6,584.5 154.6,592.0 134.7,580.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="143.5" y="574.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1A1A1A">Hybrid retrieve</text>
+<text x="143.5" y="588.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#4A4A4A">bounded set</text>
+<polygon points="185.8,604.4 208.5,617.5 208.5,615.1 185.8,602.0" fill="#D5DEE8" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="192.7,626.6 170.1,613.5 170.1,611.1 192.7,624.2" fill="#C5D0DC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="208.5,617.5 192.7,626.6 192.7,624.2 208.5,615.1" fill="#B7C3D0" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="185.8,602.0 208.5,615.1 192.7,624.2 170.1,611.1" fill="#F1EDFF" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="185.8,606.0 205.7,617.5 205.7,606.5 185.8,595.0" fill="#9684E0" stroke="#1A1A1A" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="192.7,625.0 172.8,613.5 172.8,602.5 192.7,614.0" fill="#B8A8F0" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="205.7,617.5 192.7,625.0 192.7,614.0 205.7,606.5" fill="#7A68CA" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="185.8,595.0 205.7,606.5 192.7,614.0 172.8,602.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="181.6" y="596.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1A1A1A">Chat deployment</text>
+<text x="181.6" y="610.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#4A4A4A">Ask answer</text>
+<polygon points="223.9,626.4 246.6,639.5 246.6,637.1 223.9,624.0" fill="#D5DEE8" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="230.9,648.6 208.2,635.5 208.2,633.1 230.9,646.2" fill="#C5D0DC" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="246.6,639.5 230.9,648.6 230.9,646.2 246.6,637.1" fill="#B7C3D0" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="223.9,624.0 246.6,637.1 230.9,646.2 208.2,633.1" fill="#FFF0E6" stroke="#1A1A1A" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="223.9,628.0 243.8,639.5 243.8,628.5 223.9,617.0" fill="#E8875A" stroke="#1A1A1A" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="230.9,647.0 210.9,635.5 210.9,624.5 230.9,636.0" fill="#F5A77A" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="243.8,639.5 230.9,647.0 230.9,636.0 243.8,628.5" fill="#CC6B44" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="223.9,617.0 243.8,628.5 230.9,636.0 210.9,624.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="219.7" y="618.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1A1A1A">Citations</text>
+<text x="219.7" y="632.9" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#4A4A4A">validated</text>
+<path d="M117.0,526.6 Q144.7,502.6 172.4,534.6" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M117.0,526.6 Q144.7,502.6 172.4,534.6" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+<path d="M172.4,534.6 Q191.4,517.2 210.5,555.8" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M172.4,534.6 Q191.4,517.2 210.5,555.8" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+<path d="M117.0,526.6 Q124.1,514.4 131.3,558.1" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M117.0,526.6 Q124.1,514.4 131.3,558.1" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" />
+<path d="M75.4,550.6 Q110.0,542.6 144.7,590.6" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M75.4,550.6 Q110.0,542.6 144.7,590.6" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" />
+<path d="M210.5,555.8 Q177.6,545.2 144.7,590.6" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M210.5,555.8 Q177.6,545.2 144.7,590.6" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" />
+<path d="M131.3,558.1 Q138.0,546.4 144.7,590.6" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M131.3,558.1 Q138.0,546.4 144.7,590.6" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" />
+<path d="M144.7,590.6 Q163.7,573.6 182.8,612.6" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M144.7,590.6 Q163.7,573.6 182.8,612.6" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+<path d="M182.8,612.6 Q201.8,595.6 220.9,634.6" fill="none" stroke="#9EC5FF" stroke-width="5" opacity="0.35"/><path d="M182.8,612.6 Q201.8,595.6 220.9,634.6" fill="none" stroke="#4A7FD4" stroke-width="2.2" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+</g>
+</svg>
