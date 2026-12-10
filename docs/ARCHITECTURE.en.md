@@ -6,9 +6,15 @@ InsightHub is a self-hosted FastAPI + React application backed by PostgreSQL (pg
 
 Five Compose services (Nginx frontend, FastAPI, RQ Worker, PostgreSQL 17+pgvector, Redis) and three named volumes (`postgres_data`, `redis_data`, `app_data`). The browser reaches Nginx `:80` through host `WEB_PORT` (default 8080). FastAPI listens on container port `8090`. PostgreSQL, Redis, and the Worker are Compose services, not FastAPI modules. The API enqueues Redis/RQ jobs; the Worker consumes them. Chat, embedding, and image providers are optional runtime configuration.
 
-![Architecture overview](assets/diagrams/en/architecture-overview.svg)
+<p align="center">
+  <a href="assets/diagrams/zh/architecture-overview.webp">
+    <img src="assets/diagrams/zh/architecture-overview.webp" alt="InsightHub v1.1.0 architecture overview (Simplified Chinese labels)" width="720">
+  </a>
+</p>
 
-Raster export from the vector source (4096 px long edge): [architecture-overview.webp](assets/diagrams/en/architecture-overview.webp). Module diagram: [architecture.svg](assets/diagrams/en/architecture.svg). Logical sources: [`diagrams/*.mmd`](diagrams/README.en.md). Regenerate: `python scripts/render_diagrams.py`.
+The figure is a visual concept overview with Simplified Chinese labels (native 1122×1402), not a deployment contract. `WEB_PORT` is the host port to Nginx; PostgreSQL, Redis, and the Worker are separate Compose services; SSRF applies to request validation and actual egress; ordinary search does not depend on Chat; AI `AnalysisRun` is optional. Precise relationships follow the source, Compose file, and the diagrams below.
+
+Module diagram: [architecture.svg](assets/diagrams/en/architecture.svg). Logical sources: [`diagrams/*.mmd`](diagrams/README.en.md). Special-purpose SVGs can be regenerated with `python scripts/render_diagrams.py` (that command does not replace this overview WebP).
 
 ## Source to evidence
 

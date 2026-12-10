@@ -9,8 +9,8 @@ Documentation diagrams use a **2.5D isometric** look (pastel modules, platforms,
 | Role | Path |
 |------|------|
 | Logical Mermaid sources | `docs/diagrams/*.mmd` |
-| Rendered SVG / WebP (English) | `docs/assets/diagrams/en/*.svg` plus `architecture-overview.webp` |
-| Rendered SVG / WebP (简体中文) | `docs/assets/diagrams/zh/*.svg` plus `architecture-overview.webp` |
+| Rendered SVG (English) | `docs/assets/diagrams/en/*.svg` |
+| Rendered SVG / conceptual overview (简体中文) | `docs/assets/diagrams/zh/*.svg`; README uses the user-provided `architecture-overview.webp` |
 | Renderer | `scripts/render_diagrams.py` |
 | SVG primitives | `scripts/diagrams/isometric_svg.py` |
 
@@ -26,7 +26,7 @@ Commit both `.mmd` and generated `.svg` files. User-facing docs embed SVG, not d
 
 ## Diagram set
 
-- `architecture-overview` — layered overview: Compose runtime, URL acquisition + SSRF, default extract/index vs on-demand analysis/Ask/linked collection
+- `architecture-overview.webp` — user-provided conceptual overview (Simplified Chinese, original resolution). Not produced by `render_diagrams.py` and not a deployment contract.
 - `architecture` — browser, API, worker, PostgreSQL, Redis, app_data, optional providers
 - `ingest-to-evidence` — collection through Claims/Evidence
 - `docker-topology` — Compose services and volumes

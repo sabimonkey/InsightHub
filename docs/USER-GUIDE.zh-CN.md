@@ -1,12 +1,12 @@
-# InsightHub 使用手册
+# 📖 InsightHub 使用手册
 
 面向第一次部署 InsightHub v1.1.0 的使用者。产品界面为简体中文。命令以发布用 Compose 文件为准。
 
-相关文档：[安装指南](INSTALL.zh-CN.md) · [模型配置](MODELS.zh-CN.md) · [故障排查](TROUBLESHOOTING.zh-CN.md) · [架构说明](ARCHITECTURE.zh-CN.md) · [English](USER-GUIDE.en.md)
+相关文档：[🐳 安装指南](INSTALL.zh-CN.md) · [⚙️ 模型配置](MODELS.zh-CN.md) · [❓ 故障排查](TROUBLESHOOTING.zh-CN.md) · [🏗️ 架构说明](ARCHITECTURE.zh-CN.md) · [English](USER-GUIDE.en.md)
 
 ---
 
-## 1. 安装与启动
+## 🐳 1. 安装与启动
 
 ### 环境要求
 
@@ -41,7 +41,10 @@ docker compose -f compose.release.yaml restart
 docker compose -f compose.release.yaml down
 ```
 
-`down` 保留 `postgres_data`、`redis_data`、`app_data`。删除数据需要 `--volumes`，且不可恢复。
+`down` 保留 `postgres_data`、`redis_data`、`app_data`。
+
+> [!CAUTION]
+> 删除数据需要 `--volumes`，且不可恢复。不要对运营卷使用该参数。
 
 ### 常见启动问题
 
@@ -56,7 +59,7 @@ Windows 无 Docker 的本机安装见 [INSTALL-LOCAL.zh-CN.md](INSTALL-LOCAL.zh-
 
 ---
 
-## 2. 首次配置
+## ⚙️ 2. 首次配置
 
 1. 打开 `http://localhost:8080`，进入 **设置 → AI 模型**。
 2. 按需添加 Chat Provider 凭据（经加密 Vault，不要写进仓库或 Issue）。
@@ -68,19 +71,18 @@ Windows 无 Docker 的本机安装见 [INSTALL-LOCAL.zh-CN.md](INSTALL-LOCAL.zh-
 5. （可选）配置图像 Provider（发行代码含 MiniMax `image-01`）并核对付费额度后再启用封面流程。
 6. 查看页面上的核心服务与 Worker 状态；以 Compose `ps` 和 `/ready` 为准，不要只看一次截图。
 
-**必需 vs 可选：** 收集、提取、知识库浏览和关键词搜索在无模型时可用。分析、问答、笔记需要对应 Chat 路由。语义检索与 AI 封面可选。
+> [!TIP]
+> **必需 vs 可选：** 收集、提取、知识库浏览和关键词搜索在无模型时可用。分析、问答、笔记需要对应 Chat 路由。语义检索与 AI 封面可选。「已配置」只表示保存了凭据和路由，不表示 Provider 当前在线或有额度。
 
-「已配置」只表示保存了凭据和路由，不表示 Provider 当前在线或有额度。
-
-![设置页](assets/screenshots/settings.webp)
+![设置页：模型工作流与运行状态](assets/screenshots/settings.webp)
 
 ---
 
-## 3. 日常使用
+## 📖 3. 日常使用
 
 步骤可按需跳过；依赖关系见各节「前置条件」。
 
-### 第一步：收集资料
+### 📥 第一步：收集资料
 
 **用途：** 把网址、文本或文件变成一条可跟踪的资料记录。  
 **入口：** 主导航「收集」。
@@ -102,24 +104,27 @@ Windows 无 Docker 的本机安装见 [INSTALL-LOCAL.zh-CN.md](INSTALL-LOCAL.zh-
 
 在最近收集或知识库卡片上查看提取是否成功、失败码或排队中。失败时可按页面提示重试或改为上传文件 / 粘贴文本。原始字节一旦写入，后续流程使用快照。
 
-### 第三步：浏览知识库
+### 📚 第三步：浏览知识库
 
 **入口：** 「知识库」。卡片显示标题、来源、时间、状态与可选封面。可按分类筛选、排序，点击进入详情。封面失败不影响提取。
 
 ![知识库](assets/screenshots/library.webp)
 
-### 第四步：知识详情与按需分析
+### 🧠 第四步：知识详情与按需分析
 
 **前置：** 提取成功后可阅读原文与切块；AI 分析另需 `ANALYSIS` 路由。  
 **入口：** 卡片进入详情。
 
 详情提供：原始资料、提取正文、切块、按需分析（摘要、资源清单、要点、Claim / Evidence、出处）、重新分析、复制 Markdown、导出 PDF。
 
-若显示 **部分完成**，表示系统区分了已保留内容与未通过来源依据校验的内容。引用校验不是事实核查。
+若显示 **部分完成**，表示系统区分了已保留内容与未通过来源依据校验的内容。
+
+> [!WARNING]
+> 引用校验不是事实核查，也不能保证模型结论正确。
 
 ![知识详情](assets/screenshots/knowledge-detail.webp)
 
-### 第五步：检索
+### 🔍 第五步：检索
 
 **前置：** 至少有已提取资料。Chat **不是**搜索前置。向量检索需要 Embedding 与索引。  
 **入口：** 「搜索」。
@@ -128,16 +133,19 @@ Windows 无 Docker 的本机安装见 [INSTALL-LOCAL.zh-CN.md](INSTALL-LOCAL.zh-
 
 ![搜索](assets/screenshots/search.webp)
 
-### 第六步：问答
+### 💬 第六步：问答
 
 **前置：** 可检索资料 + `ASK_PLANNER` / `ASK_ANSWER`。  
 **入口：** 「问答」。
 
-新建对话、提问。回答带引用与证据片段，并可能提示 **覆盖上限**：当次检索集小于所选范围或全部知识库。未检索到的资料不得理解为「已经掌握」。对话可持久化。
+新建对话、提问。回答带引用与证据片段，并可能提示 **覆盖上限**：当次检索集小于所选范围或全部知识库。对话可持久化。
+
+> [!IMPORTANT]
+> 未检索到的资料不得理解为「已经掌握」。覆盖范围是当次检索集，不是整个知识库。
 
 ![问答](assets/screenshots/ask.webp)
 
-### 第七步：综合学习笔记
+### 📝 第七步：综合学习笔记
 
 **前置：** 候选集中存在符合要求的**已完成分析**；需要 `BRIEF` 路由。  
 **入口：** 「笔记」。
@@ -148,7 +156,7 @@ Windows 无 Docker 的本机安装见 [INSTALL-LOCAL.zh-CN.md](INSTALL-LOCAL.zh-
 
 ---
 
-## 4. 维护与排查
+## 🛠️ 4. 维护与排查
 
 | 问题 | 说明 |
 |---|---|

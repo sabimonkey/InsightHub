@@ -4,11 +4,17 @@ InsightHub 是自托管的 FastAPI + React 应用，使用 PostgreSQL（pgvector
 
 ## 系统总览
 
-五个 Compose 服务（Nginx 前端、FastAPI、RQ Worker、PostgreSQL 17+pgvector、Redis）与三个命名卷（`postgres_data`、`redis_data`、`app_data`）。浏览器经主机 `WEB_PORT`（默认 8080）访问 Nginx `:80`；FastAPI 监听容器内 `8090`，不直接作为默认对外端口。PostgreSQL、Redis、Worker 是 Compose 服务，不是 FastAPI 内部模块。API 经 Redis/RQ 投递任务，Worker 消费。Chat / Embedding / 配图为运行时按需配置。
+五个 Compose 服务（Nginx 前端、FastAPI、RQ Worker、PostgreSQL 17+pgvector、Redis）与三个命名卷（`postgres_data`、`redis_data`、`app_data`）。浏览器经主机 `WEB_PORT`（默认 8080）访问 Nginx `:80`；FastAPI 监听容器内 `8090`。PostgreSQL、Redis、Worker 是 Compose 服务，不是 FastAPI 内部模块。API 经 Redis/RQ 投递任务，Worker 消费。Chat / Embedding / 配图为运行时按需配置。
 
-![架构总览](assets/diagrams/zh/architecture-overview.svg)
+<p align="center">
+  <a href="assets/diagrams/zh/architecture-overview.webp">
+    <img src="assets/diagrams/zh/architecture-overview.webp" alt="InsightHub v1.1.0 架构总览" width="720">
+  </a>
+</p>
 
-高清栅格（由矢量渲染，长边 4096）：[architecture-overview.webp](assets/diagrams/zh/architecture-overview.webp)。模块图：[architecture.svg](assets/diagrams/zh/architecture.svg)。逻辑源：[`diagrams/*.mmd`](diagrams/README.zh-CN.md)。重新生成：`python scripts/render_diagrams.py`。
+上图为可视化概念总览（简体中文标注，原图 1122×1402），不是精确部署合同。`WEB_PORT` 表示宿主机访问 Nginx 的端口；PostgreSQL、Redis 和 Worker 均为独立 Compose 服务；SSRF 防护作用于请求验证及实际出站；普通搜索不依赖 Chat 模型；AI `AnalysisRun` 属于可选分析流程。精确关系以源码、Compose 与下文专项图为准。
+
+模块图：[architecture.svg](assets/diagrams/zh/architecture.svg)。逻辑源：[`diagrams/*.mmd`](diagrams/README.zh-CN.md)。专项 SVG 可用 `python scripts/render_diagrams.py` 重新生成（不会改写本概念总览 WebP）。
 
 ## 资料到证据
 

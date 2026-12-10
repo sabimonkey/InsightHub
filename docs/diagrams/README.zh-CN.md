@@ -9,8 +9,8 @@
 | 用途 | 路径 |
 |------|------|
 | Mermaid 逻辑源 | `docs/diagrams/*.mmd` |
-| 英文 SVG / WebP | `docs/assets/diagrams/en/*.svg`，总览另有 `architecture-overview.webp` |
-| 简体中文 SVG / WebP | `docs/assets/diagrams/zh/*.svg`，总览另有 `architecture-overview.webp` |
+| 英文 SVG | `docs/assets/diagrams/en/*.svg` |
+| 简体中文 SVG / 概念总览 | `docs/assets/diagrams/zh/*.svg`；README 主展示图为用户提供的 `architecture-overview.webp` |
 | 生成脚本 | `scripts/render_diagrams.py` |
 | SVG 图元 | `scripts/diagrams/isometric_svg.py` |
 
@@ -26,7 +26,7 @@ python scripts/render_diagrams.py
 
 ## 图表清单
 
-- `architecture-overview` — 分层总览：Compose 运行时、URL 获取与 SSRF、提取/索引默认路径与按需分析/问答/关联收集
+- `architecture-overview.webp` — 用户提供的可视化概念总览（简体中文，原分辨率归档）。不是 `render_diagrams.py` 的输出，也不作为精确部署合同。
 - `architecture` — 浏览器、API、Worker、PostgreSQL、Redis、app_data、可选 Provider
 - `ingest-to-evidence` — 收集到 Claim/Evidence
 - `docker-topology` — Compose 服务与卷

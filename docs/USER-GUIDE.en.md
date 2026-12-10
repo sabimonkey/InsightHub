@@ -1,12 +1,12 @@
-# InsightHub user guide
+# 📖 InsightHub user guide
 
 For a first-time operator of InsightHub v1.1.0. The product UI is Simplified Chinese; screenshots below use that UI. Commands match `compose.release.yaml`.
 
-See also: [install](INSTALL.en.md) · [models](MODELS.en.md) · [troubleshooting](TROUBLESHOOTING.en.md) · [architecture](ARCHITECTURE.en.md) · [简体中文](USER-GUIDE.zh-CN.md)
+See also: [🐳 install](INSTALL.en.md) · [⚙️ models](MODELS.en.md) · [❓ troubleshooting](TROUBLESHOOTING.en.md) · [🏗️ architecture](ARCHITECTURE.en.md) · [简体中文](USER-GUIDE.zh-CN.md)
 
 ---
 
-## 1. Install and start
+## 🐳 1. Install and start
 
 ### Requirements
 
@@ -41,7 +41,10 @@ docker compose -f compose.release.yaml restart
 docker compose -f compose.release.yaml down
 ```
 
-`down` keeps `postgres_data`, `redis_data`, and `app_data`. `--volumes` deletes them.
+`down` keeps `postgres_data`, `redis_data`, and `app_data`.
+
+> [!CAUTION]
+> `--volumes` deletes local data and is not recoverable. Do not use it on an operator stack.
 
 ### Startup issues
 
@@ -56,7 +59,7 @@ Windows without Docker: [INSTALL-LOCAL.en.md](INSTALL-LOCAL.en.md).
 
 ---
 
-## 2. First-time model setup
+## ⚙️ 2. First-time model setup
 
 1. Open **Settings → AI models**.
 2. Add Chat provider credentials through the encrypted Vault (never commit them).
@@ -68,17 +71,18 @@ Windows without Docker: [INSTALL-LOCAL.en.md](INSTALL-LOCAL.en.md).
 5. Optional image provider (release registers MiniMax `image-01`); review cost before enabling covers.
 6. Treat Compose `ps` and `/ready` as health source of truth.
 
-Collection, extraction, library browsing, and keyword search work with no model. Analysis, Ask, and notes need Chat routes. Embeddings and covers are optional. **Configured ≠ verified online.**
+> [!TIP]
+> Collection, extraction, library browsing, and keyword search work with no model. Analysis, Ask, and notes need Chat routes. Embeddings and covers are optional. **Configured ≠ verified online.**
 
 ![Settings](assets/screenshots/settings.webp)
 
 ---
 
-## 3. Daily use
+## 📖 3. Daily use
 
 Order is a guide, not a pipeline. Dependencies are listed per section.
 
-### Step 1 — Collect
+### 📥 Step 1 — Collect
 
 **Entry:** Collection. Choose **URL**, **Text**, or **File**, submit, then watch **Recently collected**. Uploads include PDF, DOCX, text/Markdown, and common images.
 
@@ -92,33 +96,39 @@ After a successful URL extract, a **bounded** linked-collection job may record r
 
 Use recent items or library cards. Retry or fall back to text/file on failure. Later steps use the stored snapshot.
 
-### Step 3 — Library
+### 📚 Step 3 — Library
 
 **Entry:** Knowledge library. Cards show title, origin, time, status, and optional cover. Filter, sort, open details.
 
 ![Library](assets/screenshots/library.webp)
 
-### Step 4 — Details and on-demand analysis
+### 🧠 Step 4 — Details and on-demand analysis
 
 **Needs:** successful extraction to read the body; `ANALYSIS` to run AI analysis.
 
-Details: raw source, extraction, chunks, optional summary / resources / takeaways / Claim / Evidence, re-analyze, copy Markdown, export PDF. **Partial completion** separates retained content from failed provenance checks. Citation checks are not fact-checking.
+Details: raw source, extraction, chunks, optional summary / resources / takeaways / Claim / Evidence, re-analyze, copy Markdown, export PDF. **Partial completion** separates retained content from failed provenance checks.
+
+> [!WARNING]
+> Citation checks are not fact-checking and do not guarantee correctness.
 
 ![Source details](assets/screenshots/knowledge-detail.webp)
 
-### Step 5 — Search
+### 🔍 Step 5 — Search
 
 **Needs:** extracted sources. Chat is **not** required. Vector mode needs embeddings and an index.
 
 ![Search](assets/screenshots/search.webp)
 
-### Step 6 — Ask
+### 💬 Step 6 — Ask
 
-**Needs:** retrievable sources plus Ask routes. Answers cite the **retrieved** set. Coverage notices mean that set is smaller than the selected scope or the whole library.
+**Needs:** retrievable sources plus Ask routes. Answers cite the **retrieved** set.
+
+> [!IMPORTANT]
+> Coverage notices mean that set is smaller than the selected scope or the whole library. Unretrieved sources are not “already known.”
 
 ![Ask](assets/screenshots/ask.webp)
 
-### Step 7 — Study notes
+### 📝 Step 7 — Study notes
 
 **Needs:** eligible **completed analyses** and `BRIEF`. Preview candidates, generate, read history, regenerate, copy, export Markdown / PDF / DOCX. Wait for queued jobs to finish.
 
@@ -126,7 +136,7 @@ Details: raw source, extraction, chunks, optional summary / resources / takeaway
 
 ---
 
-## 4. Operations
+## 🛠️ 4. Operations
 
 | Issue | Notes |
 |---|---|
